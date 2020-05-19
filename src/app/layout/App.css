@@ -18,21 +18,18 @@
 .homeComponent {
   height: 110vh;
   background-color: #282c34;
-  /* background-image: url("/assets/images/waves.png"); */
   background-repeat: no-repeat;
   background-position: center;
   background-size: 100%;
   
 }
-Menu.Item > .active {
-  border-bottom: 1px solid white;
-}
+
 .navigationBar label {
   color: aliceblue;
+
 }
 
-/*  animated pro-pic */
-
+/*  animated profile-pic */
 
 body {
   font-family: -apple-system, BlinkMacSystemFont, avenir next, avenir, helvetica neue, helvetica, ubuntu,
@@ -45,6 +42,7 @@ body {
   -ms-user-select: none;
   user-select: none;
   cursor: default;
+  margin : 0;
 }
 
 .homeComponent {
@@ -56,9 +54,9 @@ body {
 }
 
 .card {
-  
-  width: 45ch;
-  height: 45ch;
+  margin-bottom: 17rem;
+  width: 41ch;
+  height: 42ch;
   background: grey;
   border-radius: 180px;
   background-image: url("/assets/images/blacknwhite.jpg");
@@ -67,12 +65,13 @@ body {
   box-shadow: 0px 10px 30px -5px rgba(0, 0, 0, 0.3);
   transition: box-shadow 0.5s;
   will-change: transform;
-  border: 15px solid rgb(223, 218, 218);
+  border: 10px solid rgb(223, 218, 218);
 }
 
 .card:hover {
   box-shadow: 0px 30px 100px -10px rgba(96, 78, 177, 0.836);
 }
+
 /* My name */
 .myName{
   display: flex;

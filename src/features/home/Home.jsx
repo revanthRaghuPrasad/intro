@@ -16,9 +16,9 @@ export default function Home() {
   }));
 
   return (
-    <div>
+    
       <div id='homeId' className='homeComponent'>
-        
+
         <animated.div
           class='card'
           onMouseMove={({ clientX: x, clientY: y }) => set({ xys: calc(x, y) })}
@@ -26,6 +26,5 @@ export default function Home() {
           style={{ transform: props.xys.interpolate(trans) }}
         />
       </div>
-    </div>
   );
 }
