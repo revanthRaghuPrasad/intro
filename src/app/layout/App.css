@@ -1,21 +1,31 @@
-.navigationBar{
+.navigationBar {
   position: fixed;
   width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
-  
 }
 
-.contactComponent{
+.contactComponent {
   height: 100vh;
   background-color: aqua;
 }
-.aboutComponent{
+.aboutComponent {
   height: 100vh;
-  background-color:brown;
+  background-color: brown;
 }
-.homeComponent{
-  height: 100vh;
-  background-color:darkgrey;
+.homeComponent {
+  height: 110vh;
+  background-color: #282c34;
+  /* background-image: url("/assets/images/waves.png"); */
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100%;
+  color: aliceblue;
+}
+Menu.Item > .active {
+  border-bottom: 1px solid white;
+}
+.navigationBar label {
+  color: aliceblue;
 }

@@ -1,12 +1,10 @@
-import React, { Component } from 'react'
+import React from "react";
 
- class Home extends Component {
-    render() {
-        return (
-            <div className="homeComponent" id="homeId">
-                
-            </div>
-        )
-    }
+
+export default function Home() {
+  return (
+   
+    <div id='homeId' className='homeComponent'>
+    </div>
+  );
 }
-export default Home;
