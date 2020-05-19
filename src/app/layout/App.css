@@ -29,3 +29,52 @@ Menu.Item > .active {
 .navigationBar label {
   color: aliceblue;
 }
+
+/*  animated pro-pic */
+
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, avenir next, avenir, helvetica neue, helvetica, ubuntu,
+    roboto, noto, segoe ui, arial, sans-serif;
+  background: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  cursor: default;
+}
+
+.homeComponent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 50px;
+}
+
+.card {
+  border-radius: 30rem;
+  width: 45ch;
+  height: 45ch;
+  background: grey;
+  border-radius: 5px;
+  background-image: url("/assets/images/blacknwhite.jpg");
+  background-size: cover;
+  background-position: center center;
+  box-shadow: 0px 10px 30px -5px rgba(0, 0, 0, 0.3);
+  transition: box-shadow 0.5s;
+  will-change: transform;
+  border: 15px solid rgb(250, 250, 250);
+}
+
+.card:hover {
+  box-shadow: 0px 30px 100px -10px rgba(70, 60, 117, 0.836);
+}
+/* My name */
+.myName{
+  display: flex;
+  align-content: center;
+  margin-top: 100rem;
+}
