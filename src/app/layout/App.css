@@ -22,7 +22,7 @@
   background-repeat: no-repeat;
   background-position: center;
   background-size: 100%;
-  color: aliceblue;
+  
 }
 Menu.Item > .active {
   border-bottom: 1px solid white;
@@ -71,7 +71,7 @@ body {
 }
 
 .card:hover {
-  box-shadow: 0px 30px 100px -10px rgba(70, 60, 117, 0.836);
+  box-shadow: 0px 30px 100px -10px rgba(96, 78, 177, 0.836);
 }
 /* My name */
 .myName{
