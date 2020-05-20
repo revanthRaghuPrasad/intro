@@ -1,3 +1,5 @@
+
+
 .navigationBar {
   position: fixed;
   width: 100%;
@@ -45,16 +47,26 @@ body {
   margin : 0;
 }
 
-.homeComponent {
+.circle {
+  position: relative;
   display: flex;
   align-items: center;
+  justify-content: center; 
+  top: 6rem;
+}
+
+.myName{
+  display: flex;
+  align-content: center;
   justify-content: center;
-  overflow: hidden;
-  margin-bottom: 50px;
+  position: relative;
+  top: 8rem;
+  font-family: 'Merienda', cursive;
+  color: aliceblue;
 }
 
 .card {
-  margin-bottom: 17rem;
+  
   width: 41ch;
   height: 42ch;
   background: grey;
@@ -72,9 +84,15 @@ body {
   box-shadow: 0px 30px 100px -10px rgba(96, 78, 177, 0.836);
 }
 
-/* My name */
-.myName{
-  display: flex;
-  align-content: center;
-  margin-top: 100rem;
+/* skills */
+.homePageData > div{
+color: aliceblue;
+display: flex;
+align-content: center;
+justify-content: center;
+position: relative;
+top: 11rem;
 }
+
+  
+

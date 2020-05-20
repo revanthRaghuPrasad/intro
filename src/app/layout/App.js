@@ -5,6 +5,7 @@ import Home from "../../features/home/Home";
 import About from "../../features/about/About";
 import Contact from "../../features/contact/Contact";
 
+
 function App() {
   return (
     <div className='App'>
