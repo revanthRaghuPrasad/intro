@@ -47,7 +47,7 @@ function Home() {
         <Spring
           from={{ opacity: 0 }}
           to={{ opacity: 2 }}
-          config={{ delay: 2000, duration: 2000 }}
+          config={{ delay: 1500, duration: 1000 }}
         >
           {(props) => (
             <div style={props}>
@@ -69,21 +69,34 @@ function Home() {
           )}
         </Spring>
       </div>
-      <Link
-        smooth={true}
-        to='aboutId'
-        duration={600}
-        activeClass='active'
-        spy={true}
-      >
-        <div className='downIcon'>
-          <div className='arrow bounce'>
-            <Icon.Group size='big'>
-              <Icon name='hand point down outline' />
-            </Icon.Group>
-          </div>
-        </div>
-      </Link>
+
+      <div>
+        <Spring
+          from={{ opacity: 0 }}
+          to={{ opacity: 1 }}
+          config={{ delay: 1800, duration: 1000 }}
+        >
+          {(props) => (
+            <div style={props}>
+              <Link
+                smooth={true}
+                to='aboutId'
+                duration={600}
+                activeClass='active'
+                spy={true}
+              >
+                <div className='downIcon'>
+                  <div className='arrow bounce'>
+                    <Icon.Group size='big'>
+                      <Icon name='hand point down outline' />
+                    </Icon.Group>
+                  </div>
+                </div>
+              </Link>
+            </div>
+          )}
+        </Spring>
+      </div>
     </div>
   );
 }

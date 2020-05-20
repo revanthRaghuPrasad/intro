@@ -8,7 +8,7 @@ class Navbar extends Component {
     return (
       <div>
         <Spring
-          from={{ opacity: 0, marginTop: -40 }}
+          from={{ opacity: 0, marginTop: -60 }}
           to={{ opacity: 1, marginTop: 0 }}
         >
           {(props) => (
