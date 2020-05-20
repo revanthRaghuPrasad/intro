@@ -23,7 +23,6 @@
   background-repeat: no-repeat;
   background-position: center;
   background-size: 100%;
-  
 }
 
 .navigationBar label {
@@ -105,7 +104,7 @@ top: 10rem;
     position: relative;
     display: flex;
     align-content: center;
-    justify-content: center;
+    left: 5rem;
     top: 5rem;
   }
   .arrow{
@@ -123,9 +122,9 @@ top: 10rem;
       transform: translateY(0);
     }
     40% {
-      transform: translateY(-30px);
+      transform: translateY(-20px);
     }
     60% {
-      transform: translateY(-15px);
+      transform: translateY(-10px);
     }
   }

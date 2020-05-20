@@ -2,6 +2,7 @@ import React from "react";
 import { useSpring, animated } from "react-spring";
 import { Spring } from "react-spring/renderprops";
 import { Icon } from "semantic-ui-react";
+import { Link } from "react-scroll";
 
 const calc = (x, y) => [
   -(y - window.innerHeight / 2) / 20,
@@ -68,13 +69,21 @@ function Home() {
           )}
         </Spring>
       </div>
-      <div className='downIcon'>
-        <div className='arrow bounce'>
-          <Icon.Group size='big'>
-            <Icon name='hand point down outline' />
-          </Icon.Group>
+      <Link
+        smooth={true}
+        to='aboutId'
+        duration={600}
+        activeClass='active'
+        spy={true}
+      >
+        <div className='downIcon'>
+          <div className='arrow bounce'>
+            <Icon.Group size='big'>
+              <Icon name='hand point down outline' />
+            </Icon.Group>
+          </div>
         </div>
-      </div>
+      </Link>
     </div>
   );
 }

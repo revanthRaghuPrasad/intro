@@ -19,7 +19,7 @@ class Navbar extends Component {
                     <Link
                       smooth={true}
                       to='homeId'
-                      duration={600}
+                      duration={500}
                       activeClass='active'
                       spy={true}
                     >
@@ -31,7 +31,7 @@ class Navbar extends Component {
                     <Link
                       smooth={true}
                       to='aboutId'
-                      duration={600}
+                      duration={500}
                       activeClass='active'
                       spy={true}
                     >
@@ -43,7 +43,7 @@ class Navbar extends Component {
                     <Link
                       smooth={true}
                       to='contactId'
-                      duration={600}
+                      duration={500}
                       activeClass='active'
                       spy={true}
                     >
