@@ -14,8 +14,8 @@
   background-color: aqua;
 }
 .aboutComponent {
-  height: 100vh;
-  background-color: brown;
+  height: 110vh;
+  background-image: linear-gradient(#282c34,grey);
 }
 .homeComponent {
   height: 110vh;
