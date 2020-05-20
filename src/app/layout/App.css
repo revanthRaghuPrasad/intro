@@ -1,5 +1,16 @@
 
 
+body{
+  padding:0;
+  margin: 0 auto;
+}
+
+div{
+  padding: auto;
+  height: auto;
+  margin: 0 auto;
+}
+
 .navigationBar {
   position: fixed;
   width: 100%;
@@ -11,14 +22,14 @@
 
 .contactComponent {
   height: 100vh;
-  background-color: aqua;
+  background-image: linear-gradient(grey,rgb(214, 208, 208));
 }
 .aboutComponent {
-  height: 110vh;
+  height: 120vh;
   background-image: linear-gradient(#282c34,grey);
 }
 .homeComponent {
-  height: 110vh;
+  height: 120vh;
   background-color: #282c34;
   background-repeat: no-repeat;
   background-position: center;
@@ -96,19 +107,20 @@ top: 10rem;
 }
 #skill{
   color: aliceblue;
+  line-height: 150%;
 }
   /* page-down-icon */
   .downIcon{
-    color: aliceblue;
-    font-weight: lighter;
+    
+    
     position: relative;
     display: flex;
-    align-content: center;
-    left: 5rem;
-    top: 5rem;
+    align-items: center;
+    left: 5%;
+    top: 2rem;
   }
   .arrow{
-    text-align: center;
+    color: aliceblue;
     margin: 8% 0;
   }
   .bounce {
@@ -128,3 +140,66 @@ top: 10rem;
       transform: translateY(-10px);
     }
   }
+
+
+  /* About component */
+  
+  
+  .myself{
+    color: aliceblue;
+    margin-left: 1rem;
+    position: relative;
+    top: 25%;
+    text-align: center;
+    width: 50%;
+    line-height: 150%;
+    font-size: 150%;
+
+  }
+  .aboutTiles{
+    position: relative;
+    display: flex;
+    width: 50%;
+    align-content: center;
+    justify-content: center;
+    top: -8rem;
+    right: -20rem;
+  }
+  .c {
+    position: absolute;
+    right: 25%;
+    max-width: 600px;
+    max-height: 500px;
+    width: 70%;
+    height: 45ch;
+    cursor: pointer;
+    will-change: transform, opacity;
+    border-radius: 2rem;
+  }
+  
+  .front,
+  .back {
+    background-size: cover;
+  }
+  
+  .back {
+    background-image: url("/assets/images/uNme.jpg");
+  }
+  
+  .front {
+    background-image: url("/assets/images/waves.jpg");
+  }
+#colorChange{
+  color: aquamarine;
+}
+.aboutME{
+ 
+  font-weight: bold;
+}
+.aboutDownIcon{
+
+  position: relative;
+  display: flex;
+  left: 5%;
+  top: 14rem;
+}
