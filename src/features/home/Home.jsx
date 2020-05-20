@@ -1,5 +1,7 @@
 import React from "react";
 import { useSpring, animated } from "react-spring";
+import { Spring } from "react-spring/renderprops";
+import { Icon } from "semantic-ui-react";
 
 const calc = (x, y) => [
   -(y - window.innerHeight / 2) / 20,
@@ -26,22 +28,51 @@ function Home() {
         />
       </div>
       <div>
-        <div className='myName'>
-          <h1>Revanth R Prasad</h1>
-        </div>
+        <Spring
+          from={{ opacity: 0 }}
+          to={{ opacity: 1 }}
+          config={{ delay: 1000, duration: 1000 }}
+        >
+          {(props) => (
+            <div style={props}>
+              <div className='myName'>
+                <h1>Revanth R Prasad</h1>
+              </div>
+            </div>
+          )}
+        </Spring>
       </div>
-      <div className='homePageData'>
-      <div className='frontEndFrameWork'>
-          <h3>React</h3>
-        </div>
-        <div className='frontEndtechs'>
-          <h3>HTML || CSS || Bootstrap || Javascript</h3>
-        </div>
-        <div className='frameWorks'>
-          <h2>JDBC || Springboot || Java || Hibernate || Servlets</h2>
-        </div>
-        <div className='backendTech'>
-          <h3>SQL</h3>
+      <div>
+        <Spring
+          from={{ opacity: 0 }}
+          to={{ opacity: 2 }}
+          config={{ delay: 2000, duration: 2000 }}
+        >
+          {(props) => (
+            <div style={props}>
+              <div className='homePageData'>
+                <div className='frontEndFrameWork'>
+                  <h3 id='skill'>React</h3>
+                </div>
+                <div className='frontEndtechs'>
+                  <h3 id='skill'>HTML || CSS || Bootstrap || Javascript</h3>
+                </div>
+                <div className='frameWorks'>
+                  <h2 id='skill'>Springboot || Java || Hibernate</h2>
+                </div>
+                <div className='backendTech'>
+                  <h3 id='skill'>SQL</h3>
+                </div>
+              </div>
+            </div>
+          )}
+        </Spring>
+      </div>
+      <div className='downIcon'>
+        <div className='arrow bounce'>
+          <Icon.Group size='big'>
+            <Icon name='hand point down outline' />
+          </Icon.Group>
         </div>
       </div>
     </div>
