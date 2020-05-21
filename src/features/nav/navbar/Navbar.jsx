@@ -14,7 +14,7 @@ class Navbar extends Component {
           {(props) => (
             <div style={props}>
               <div className='navigationBar'>
-                <Menu pointing secondary>
+                <Menu secondary>
                   <Menu.Item>
                     <Link
                       smooth={true}

@@ -54,7 +54,7 @@ function Home() {
             <div style={props}>
               <div className='homePageData'>
                 <div className='frontEndFrameWork'>
-                  <h3 id='skill'>React</h3>
+                  <h3 id='skill'>ReactJS</h3>
                 </div>
                 <div className='frontEndtechs'>
                   <h3 id='skill'>HTML || CSS || Bootstrap || Javascript</h3>
@@ -83,8 +83,6 @@ function Home() {
                 smooth={true}
                 to='aboutId'
                 duration={600}
-                activeClass='active'
-                spy={true}
               >
                 <div className='downIcon'>
                   <div className='arrow bounce'>
