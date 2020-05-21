@@ -13,45 +13,26 @@ function About() {
 
   return (
     <div className='aboutComponent' id='aboutId'>
-      <div className='myself'>
-        <h1 className='aboutME'> About me </h1>
-        <div>
-          Hi there,I'm a passionate{" "}
-          <span id='colorChange'>Software Devoloper</span>
-        </div>
-
-        <div>
-          based in <span id='colorChange'>Bengaluru</span>,India.
-        </div>
-
-        <div>I love working with people to do things</div>
-
-        <div>bigger than I could accomplish alone.</div>
-
-        <div>I’m motivated by bigger problems,and </div>
-
-        <div>
-          I think you’ve got some here that{" "}
-          <span id='colorChange'> I can help you to solve.</span>
+      <div className='aboutTiles'>
+        <div onClick={() => set((state) => !state)}>
+          <a.div
+            class='c back'
+            style={{ opacity: opacity.interpolate((o) => 1 - o), transform }}
+          >
+            hello
+          </a.div>
+          <a.div
+            class='c front'
+            style={{
+              opacity,
+              transform: transform.interpolate((t) => `${t} rotateX(180deg)`),
+            }}
+          >
+            Hi
+          </a.div>
         </div>
       </div>
-      <div>
-        <div className='aboutTiles'>
-          <div onClick={() => set((state) => !state)}>
-            <a.div
-              class='c back'
-              style={{ opacity: opacity.interpolate((o) => 1 - o), transform }}
-            />
-            <a.div
-              class='c front'
-              style={{
-                opacity,
-                transform: transform.interpolate((t) => `${t} rotateX(180deg)`),
-              }}
-            />
-          </div>
-        </div>
-      </div>
+
       <Link
         smooth={true}
         to='contactId'
