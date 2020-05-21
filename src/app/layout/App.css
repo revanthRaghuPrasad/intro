@@ -11,7 +11,6 @@
   height: 120vh;
   background-image: linear-gradient(#71b3b8, #e07bd3);
   background-size: 100%;
-  
 }
 .aboutComponent {
   height: 120vh;
@@ -131,9 +130,6 @@ body {
 
 .aboutTiles {
   position: relative;
-  display: flex;
-  align-content: center;
-  justify-content: center;
   background-image: linear-gradient(#e07bd3, #71b3b8);
   border-top: 0.1px solid rgb(243, 94, 193);
   box-shadow: 0 2.8px 2.2px rgba(87, 85, 85, 0.925),
@@ -159,19 +155,26 @@ body {
   left: 5%;
 }
 #title {
-  color: aliceblue;
+  
   position: relative;
+  color: aliceblue;
+  line-height: 2px;
   top: 6%;
+  left: 5%;
+  width: 90%;
 }
 
+#aboutContent {
+  text-align: justify;
+  text-align-last: initial;
+}
 
 /* Contact section */
-#homeButton{
+#homeButton {
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
   top: 6%;
   left: 45%;
-  
 }
