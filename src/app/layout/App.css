@@ -1,0 +1,205 @@
+
+
+body{
+  padding:0;
+  margin: 0 auto;
+}
+
+div{
+  padding: auto;
+  height: auto;
+  margin: 0 auto;
+}
+
+.navigationBar {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.contactComponent {
+  height: 100vh;
+  background-image: linear-gradient(grey,rgb(214, 208, 208));
+}
+.aboutComponent {
+  height: 120vh;
+  background-image: linear-gradient(#282c34,grey);
+}
+.homeComponent {
+  height: 120vh;
+  background-color: #282c34;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100%;
+}
+
+.navigationBar label {
+  color: aliceblue;
+
+}
+
+/*  animated profile-pic */
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, avenir next, avenir, helvetica neue, helvetica, ubuntu,
+    roboto, noto, segoe ui, arial, sans-serif;
+  background: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  cursor: default;
+  margin : 0;
+}
+
+.circle {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  top: 6rem;
+}
+
+.myName{
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  position: relative;
+  top: 8rem;
+  font-family: 'Merienda', cursive;
+  color: aliceblue;
+  text-decoration: underline;
+}
+
+.card {
+  
+  width: 32ch;
+  height: 33ch;
+  background: grey;
+  border-radius: 180px;
+  background-image: url("/assets/images/blacknwhite.jpg");
+  background-size: cover;
+  background-position: center center;
+  box-shadow: 0px 10px 30px -5px rgba(0, 0, 0, 0.3);
+  transition: box-shadow 0.5s;
+  will-change: transform;
+  border: 10px solid rgb(223, 218, 218);
+  
+}
+
+.card:hover {
+  box-shadow: 0px 30px 100px -10px rgba(96, 78, 177, 0.836);
+}
+
+/* skills */
+.homePageData > div{
+
+display: flex;
+align-content: center;
+justify-content: center;
+position: relative;
+top: 10rem;
+}
+#skill{
+  color: aliceblue;
+  line-height: 150%;
+}
+  /* page-down-icon */
+  .downIcon{
+    
+    
+    position: relative;
+    display: flex;
+    align-items: center;
+    left: 5%;
+    top: 2rem;
+  }
+  .arrow{
+    color: aliceblue;
+    margin: 8% 0;
+  }
+  .bounce {
+    -moz-animation: bounce 2s infinite;
+    -webkit-animation: bounce 2s infinite;
+    animation: bounce 2s infinite;
+  }
+  
+  @keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+      transform: translateY(0);
+    }
+    40% {
+      transform: translateY(-20px);
+    }
+    60% {
+      transform: translateY(-10px);
+    }
+  }
+
+
+  /* About component */
+  
+  
+  .myself{
+    color: aliceblue;
+    margin-left: 1rem;
+    position: relative;
+    top: 25%;
+    text-align: center;
+    width: 50%;
+    line-height: 150%;
+    font-size: 150%;
+
+  }
+  .aboutTiles{
+    position: relative;
+    display: flex;
+    width: 50%;
+    align-content: center;
+    justify-content: center;
+    top: -8rem;
+    right: -20rem;
+  }
+  .c {
+    position: absolute;
+    right: 25%;
+    max-width: 600px;
+    max-height: 500px;
+    width: 70%;
+    height: 45ch;
+    cursor: pointer;
+    will-change: transform, opacity;
+    border-radius: 2rem;
+  }
+  
+  .front,
+  .back {
+    background-size: cover;
+  }
+  
+  .back {
+    background-image: url("/assets/images/uNme.jpg");
+  }
+  
+  .front {
+    background-image: url("/assets/images/waves.jpg");
+  }
+#colorChange{
+  color: aquamarine;
+}
+.aboutME{
+ 
+  font-weight: bold;
+}
+.aboutDownIcon{
+
+  position: relative;
+  display: flex;
+  left: 5%;
+  top: 14rem;
+}
