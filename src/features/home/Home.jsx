@@ -19,7 +19,8 @@ function Home() {
   }));
 
   return (
-    <div id='homeId' className='homeComponent'>
+    <div id="homeBackground">
+      <div id='homeId' className='homeComponent'>
       <div className='circle'>
         <animated.div
           class='card'
@@ -98,6 +99,8 @@ function Home() {
         </Spring>
       </div>
     </div>
+    </div>
+    
   );
 }
 export default Home;
