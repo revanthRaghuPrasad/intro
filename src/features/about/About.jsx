@@ -4,6 +4,7 @@ import { Link } from "react-scroll";
 
 function About() {
   return (
+    
     <div className='aboutComponent' id='aboutId'>
       <div className='aboutTiles'>
         <div id='aboutCard'>
@@ -13,7 +14,7 @@ function About() {
             I'm <span id='colorChange'>Revanth</span>
           </h3>
           <p id='aboutContent'>
-            I'm from <span id='colorChange'>Bangalore,India.</span>I choose to
+            I'm from <span id='colorChange'>Bangalore,India. </span>I choose to
             be a <span id='colorChange'>Software developer</span> to bring my ideas
             to life and help others see what I think a better world ... It gave
             me paper to write, and I knew what I was doing.
@@ -51,6 +52,7 @@ function About() {
         </div>
       </Link>
     </div>
+   
   );
 }
 

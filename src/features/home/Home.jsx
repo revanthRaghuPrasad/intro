@@ -19,7 +19,7 @@ function Home() {
   }));
 
   return (
-    <div id="homeBackground">
+   
       <div id='homeId' className='homeComponent'>
       <div className='circle'>
         <animated.div
@@ -97,7 +97,7 @@ function Home() {
         </Spring>
       </div>
     </div>
-    </div>
+    
     
   );
 }

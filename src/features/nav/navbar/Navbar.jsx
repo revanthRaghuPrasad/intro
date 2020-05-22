@@ -6,55 +6,57 @@ import { Spring } from "react-spring/renderprops";
 class Navbar extends Component {
   render() {
     return (
-      <div>
-        <Spring
-          from={{ opacity: 0, marginTop: -60 }}
-          to={{ opacity: 1, marginTop: 0 }}
-        >
-          {(props) => (
-            <div style={props}>
-              <div className='navigationBar'>
-                <Menu secondary>
-                  <Menu.Item>
-                    <Link
-                      smooth={true}
-                      to='homeId'
-                      duration={500}
-                      activeClass='active'
-                      spy={true}
-                    >
-                      <label>Home</label>
-                    </Link>
-                  </Menu.Item>
+      <div className='navComponent'>
+        <div>
+          <Spring
+            from={{ opacity: 0, marginTop: -60 }}
+            to={{ opacity: 1, marginTop: 0 }}
+          >
+            {(props) => (
+              <div style={props}>
+                <div className='navigationBar'>
+                  <Menu secondary>
+                    <Menu.Item>
+                      <Link
+                        smooth={true}
+                        to='homeId'
+                        duration={500}
+                        activeClass='active'
+                        spy={true}
+                      >
+                        <label>Home</label>
+                      </Link>
+                    </Menu.Item>
 
-                  <Menu.Item>
-                    <Link
-                      smooth={true}
-                      to='aboutId'
-                      duration={500}
-                      activeClass='active'
-                      spy={true}
-                    >
-                      <label>About</label>
-                    </Link>
-                  </Menu.Item>
+                    <Menu.Item>
+                      <Link
+                        smooth={true}
+                        to='aboutId'
+                        duration={500}
+                        activeClass='active'
+                        spy={true}
+                      >
+                        <label>About</label>
+                      </Link>
+                    </Menu.Item>
 
-                  <Menu.Item>
-                    <Link
-                      smooth={true}
-                      to='contactId'
-                      duration={500}
-                      activeClass='active'
-                      spy={true}
-                    >
-                      <label>Contact</label>
-                    </Link>
-                  </Menu.Item>
-                </Menu>
+                    <Menu.Item>
+                      <Link
+                        smooth={true}
+                        to='contactId'
+                        duration={500}
+                        activeClass='active'
+                        spy={true}
+                      >
+                        <label>Contact</label>
+                      </Link>
+                    </Menu.Item>
+                  </Menu>
+                </div>
               </div>
-            </div>
-          )}
-        </Spring>
+            )}
+          </Spring>
+        </div>
       </div>
     );
   }

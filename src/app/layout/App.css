@@ -1,14 +1,16 @@
-.navigationBar {
+.navComponent {
   position: fixed;
   width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
   margin-top: 0.5rem;
+  
 }
 
+
 .homeComponent {
-  height: 100vh;
+  height: 120vh;
   background-image: linear-gradient(#71b3b8, #e07bd3);
 }
 .aboutComponent {
@@ -16,7 +18,7 @@
   background-image: linear-gradient(#e07bd3, #71b3b8);
 }
 .contactComponent {
-  height: 150vh;
+  height: 110vh;
   background-image: linear-gradient(#71b3b8, #f7a816);
   position: relative;
 }
@@ -252,7 +254,16 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  top: 1%;
-  left: 43%;
-  right:5rem;
+  left: 40%;
+  bottom: 30%;
+  
+}
+.myMap{
+ position: relative;
+ top:60%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ border-radius: 30px;
+
 }
