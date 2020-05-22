@@ -21,8 +21,7 @@
   background-image: linear-gradient(#71b3b8, #f7a816);
   position: relative;
 }
-#homeBackground {
-}
+
 .navigationBar label {
   color: aliceblue;
 }
@@ -135,10 +134,10 @@ body {
   box-shadow: 0 2.8px 2.2px rgba(87, 85, 85, 0.925),
     0 6.7px 5.3px rgb(150, 148, 148), 0 12.5px 10px rgb(132, 240, 240),
     0 11px 17.9px rgb(216, 42, 207), 0 41.8px 33.4px rgb(104, 102, 102),
-    0 100px 80px rgba(96, 238, 231, 0.897);
+    0 100px 80px#71b3b8;
 
-  top: 7%;
-  height: 70%;
+  top: 8%;
+  height: 80%;
   width: 70%;
   left: 15%;
 }
@@ -153,12 +152,13 @@ body {
   position: relative;
   display: flex;
   left: 5%;
+  top:3rem;
 }
 #aboutCard {
   position: relative;
   color: aliceblue;
   line-height: 2px;
-  top: 6%;
+  top: 7%;
   left: 5%;
   width: 90%;
 }
@@ -169,7 +169,7 @@ body {
 }
 .proficiency {
   position: relative;
-  top: 6rem;
+  top: 5rem;
 }
 #proId,.aboutId{
   text-decoration: underline;
@@ -178,9 +178,43 @@ body {
   color: aliceblue;
   position: relative;
   left: 5%;
-  top: -35px;
+  top:1rem;
+}
+
+.imageGrid{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  top:3rem;
+  position: relative;
+  left:5%;
+  width:70%
   
 }
+.htmlImg{
+  position: relative;
+  
+  width: 40%;
+  }
+  .javaImg{
+    width: 30%;
+    bottom: 3%;
+    left: 8%;
+    position: relative;
+  
+  
+  }
+  .dbmsImg{
+    width: 25%;
+    position: relative;
+    left: 25%;
+  
+  }
+  .springImg{
+    width: 35%;
+    position: relative;
+    left: 15%;
+  }
 
 /* Contact section */
 #homeButton {
@@ -188,6 +222,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  top: 6%;
+  top: -5%;
   left: 45%;
+  right:5rem;
 }
