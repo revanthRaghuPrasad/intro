@@ -265,7 +265,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  top:2rem;
+  top:1rem;
   text-decoration: underline;
 }
 .myMap{
@@ -273,7 +273,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  top:32%;
+  top:26%;
 }
 .findMe{
   position: relative;
@@ -282,7 +282,7 @@ body {
   color: aliceblue;
   align-items: center;
   justify-content: center;
-  top:25%
+  top:20%
   
 
 }
@@ -292,7 +292,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  top: 15%;
+  top: 10%;
   width: 100%;
 
 }
@@ -340,3 +340,53 @@ width: 100%;
   color: rgb(90, 100, 231);
 }
 
+/* Footer */
+.footer{
+ position: relative;
+ display: flex;
+ align-items: center;
+ top: 12rem;
+  
+  
+}
+.footer > h4{
+  position: relative;
+  top:10px;
+}
+
+.builtInfo{
+  position: relative;
+  width:45%;
+  left:10px;
+  top: 10%;
+}
+.thankInfo{
+  position: relative;
+  
+  width:40%
+  
+}
+.gitInfo{
+  position: relative;
+  left: 7%;
+  font-size: 80%;
+}
+#gitIcon{
+  
+  color: black;
+}
+.builtInfo > h4{
+  position: relative;
+  top:3rem;
+
+}
+#reactSym{
+  position: relative;
+  left: 6rem;
+  
+}
+#credits{
+  position: relative;
+  bottom: 2rem;
+  font-size: 10px;
+}

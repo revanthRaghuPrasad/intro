@@ -16,7 +16,7 @@ class SimpleMap extends Component {
   render() {
     return (
       // Important! Always set the container height explicitly
-      <div style={{ height: "200px", width: "100%" }}>
+      <div style={{ height: "180px", width: "100%" }}>
         <GoogleMapReact
           bootstrapURLKeys={{ key: "AIzaSyCVyLI5nA-ijq4Ec5vKXfIb_FXAPQmjOBg" }}
           defaultCenter={this.props.center}
