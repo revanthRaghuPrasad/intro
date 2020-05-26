@@ -326,17 +326,17 @@ width: 100%;
 #instaId{
   position: relative;
   right: 15%;
-  color: aliceblue;
+  color: rgb(226, 74, 99);
 
 }
 #gmailId{
   position: relative;
   right: 33%;
-  color: aliceblue;
+  color: rgba(161, 37, 37, 0.705);
 }
 #fbId{
   position: relative;
   right: 10%;
-  color: aliceblue;
+  color: rgb(90, 100, 231);
 }
 
