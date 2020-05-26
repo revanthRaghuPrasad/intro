@@ -7,18 +7,18 @@ const AnyReactComponent = () => <Icon name='map marker alternate' size='big' col
 class SimpleMap extends Component {
   static defaultProps = {
     center: {
-      lat: 59.95,
-      lng: 30.33,
+      lat: 12.883629,
+      lng: 77.547105,
     },
-    zoom: 11,
+    zoom: 15,
   };
 
   render() {
     return (
       // Important! Always set the container height explicitly
-      <div style={{ height: "200px", width: "90%" }}>
+      <div style={{ height: "200px", width: "100%" }}>
         <GoogleMapReact
-          bootstrapURLKeys={{ key: 'AIzaSyBvTs16LqMIRiI9BdFaAMqJ50RvmiA1t4Y' }}
+          bootstrapURLKeys={{ key: "AIzaSyCVyLI5nA-ijq4Ec5vKXfIb_FXAPQmjOBg" }}
           defaultCenter={this.props.center}
           defaultZoom={this.props.zoom}
         >

@@ -18,7 +18,7 @@
   background-image: linear-gradient(#e07bd3, #71b3b8);
 }
 .contactComponent {
-  height: 110vh;
+  height: 100vh;
   background-image: linear-gradient(#71b3b8, #f7a816);
   position: relative;
 }
@@ -219,19 +219,19 @@ body {
 
   .javaImg:hover{
     animation: shake 0.5s;
-    animation-iteration-count: infinite;
+    animation-iteration-count: 2;
   }
   .springImg:hover{
     animation: shake 0.5s;
-    animation-iteration-count: infinite;
+    animation-iteration-count: 2;
   }
   .htmlImg:hover{
     animation: shake 0.5s;
-    animation-iteration-count: infinite;
+    animation-iteration-count: 2;
   }
   .dbmsImg:hover {
     animation: shake 0.5s;
-    animation-iteration-count: infinite;
+    animation-iteration-count: 2;
   }
   
   @keyframes shake {
@@ -255,15 +255,88 @@ body {
   align-items: center;
   justify-content: center;
   left: 40%;
-  bottom: 30%;
+  
   
 }
+
+#heading{
+  color: aliceblue;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top:2rem;
+  text-decoration: underline;
+}
 .myMap{
- position: relative;
- top:60%;
- display: flex;
- align-items: center;
- justify-content: center;
- border-radius: 30px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top:32%;
+}
+.findMe{
+  position: relative;
+  display: flex;
+  text-decoration: underline;
+  color: aliceblue;
+  align-items: center;
+  justify-content: center;
+  top:25%
+  
 
 }
+
+.contactDetails{
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 15%;
+  width: 100%;
+
+}
+.contactIcons{
+position: relative;
+display: flex;
+align-items: center;
+justify-content: center;
+left: 5rem;
+width: 100%;
+}
+#igDiv{
+ 
+  position: relative;
+  border-radius: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  right: 10rem;
+  
+}
+#igTheme{
+  color: rgb(226, 74, 99);
+  
+}
+#gmailTheme{
+  color: rgba(161, 37, 37, 0.705);
+  
+}
+
+#instaId{
+  position: relative;
+  right: 15%;
+  color: aliceblue;
+
+}
+#gmailId{
+  position: relative;
+  right: 33%;
+  color: aliceblue;
+}
+#fbId{
+  position: relative;
+  right: 10%;
+  color: aliceblue;
+}
+
