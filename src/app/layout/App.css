@@ -1,26 +1,31 @@
 .navComponent {
   position: fixed;
-  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-top: 0.5rem;
-  
+  top: 0.5rem;
 }
-
+.firstDiv{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 
 .homeComponent {
   height: 120vh;
   background-image: linear-gradient(#71b3b8, #e07bd3);
+  width: 100%;
 }
 .aboutComponent {
   height: 100vh;
   background-image: linear-gradient(#e07bd3, #71b3b8);
+  width: 100%;
 }
 .contactComponent {
   height: 100vh;
   background-image: linear-gradient(#71b3b8, #f7a816);
   position: relative;
+  width: 100%;
 }
 
 .navigationBar label {
@@ -153,7 +158,7 @@ body {
   position: relative;
   display: flex;
   left: 5%;
-  top:3rem;
+  top: 3rem;
 }
 #aboutCard {
   position: relative;
@@ -166,87 +171,105 @@ body {
 
 #aboutContent {
   text-align: justify;
-  text-align-last: initial;
 }
 .proficiency {
   position: relative;
-  top: 5rem;
+  top: 15%;
 }
-#proId,.aboutId{
+#proId,
+.aboutId {
   text-decoration: underline;
 }
 #proId {
   color: aliceblue;
   position: relative;
   left: 5%;
-  top:1rem;
+  top: 1rem;
 }
 
-.imageGrid{
+.imageGrid {
   display: flex;
   justify-content: center;
   align-items: center;
-  top:3rem;
+  top: 3rem;
   position: relative;
-  left:5%;
-  width:70%
-  
+  left: 5%;
+  width: 70%;
 }
-.htmlImg{
+.htmlImg {
   position: relative;
-  
-  width: 40%;
-  }
-  .javaImg{
-    width: 30%;
-    bottom: 3%;
-    left: 8%;
-    position: relative;
-  
-  
-  }
-  .dbmsImg{
-    width: 25%;
-    position: relative;
-    left: 25%;
-  
-  }
-  .springImg{
-    width: 35%;
-    position: relative;
-    left: 15%;
-  }
 
-  .javaImg:hover{
-    animation: shake 0.5s;
-    animation-iteration-count: 2;
+  width: 40%;
+}
+.javaImg {
+  width: 30%;
+  bottom: 3%;
+  left: 8%;
+  position: relative;
+}
+.dbmsImg {
+  width: 25%;
+  position: relative;
+  left: 25%;
+}
+.springImg {
+  width: 35%;
+  position: relative;
+  left: 15%;
+}
+
+.javaImg:hover {
+  animation: shake 0.5s;
+  animation-iteration-count: 2;
+}
+.springImg:hover {
+  animation: shake 0.5s;
+  animation-iteration-count: 2;
+}
+.htmlImg:hover {
+  animation: shake 0.5s;
+  animation-iteration-count: 2;
+}
+.dbmsImg:hover {
+  animation: shake 0.5s;
+  animation-iteration-count: 2;
+}
+
+@keyframes shake {
+  0% {
+    transform: translate(1px, 1px) rotate(0deg);
   }
-  .springImg:hover{
-    animation: shake 0.5s;
-    animation-iteration-count: 2;
+  10% {
+    transform: translate(-1px, -2px) rotate(-1deg);
   }
-  .htmlImg:hover{
-    animation: shake 0.5s;
-    animation-iteration-count: 2;
+  20% {
+    transform: translate(-3px, 0px) rotate(1deg);
   }
-  .dbmsImg:hover {
-    animation: shake 0.5s;
-    animation-iteration-count: 2;
+  30% {
+    transform: translate(3px, 2px) rotate(0deg);
   }
-  
-  @keyframes shake {
-    0% { transform: translate(1px, 1px) rotate(0deg); }
-    10% { transform: translate(-1px, -2px) rotate(-1deg); }
-    20% { transform: translate(-3px, 0px) rotate(1deg); }
-    30% { transform: translate(3px, 2px) rotate(0deg); }
-    40% { transform: translate(1px, -1px) rotate(1deg); }
-    50% { transform: translate(-1px, 2px) rotate(-1deg); }
-    60% { transform: translate(-3px, 1px) rotate(0deg); }
-    70% { transform: translate(3px, 1px) rotate(-1deg); }
-    80% { transform: translate(-1px, -1px) rotate(1deg); }
-    90% { transform: translate(1px, 2px) rotate(0deg); }
-    100% { transform: translate(1px, -2px) rotate(-1deg); }
+  40% {
+    transform: translate(1px, -1px) rotate(1deg);
   }
+  50% {
+    transform: translate(-1px, 2px) rotate(-1deg);
+  }
+  60% {
+    transform: translate(-3px, 1px) rotate(0deg);
+  }
+  70% {
+    transform: translate(3px, 1px) rotate(-1deg);
+  }
+  80% {
+    transform: translate(-1px, -1px) rotate(1deg);
+  }
+  90% {
+    transform: translate(1px, 2px) rotate(0deg);
+  }
+  100% {
+    transform: translate(1px, -2px) rotate(-1deg);
+  }
+}
 
 /* Contact section */
 #homeButton {
@@ -255,138 +278,154 @@ body {
   align-items: center;
   justify-content: center;
   left: 40%;
-  
-  
 }
 
-#heading{
+#heading {
   color: aliceblue;
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  top:1rem;
+  top: 5rem;
   text-decoration: underline;
 }
-.myMap{
+.myMap {
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  top:26%;
+  top: 33%;
 }
-.findMe{
+.findMe {
   position: relative;
   display: flex;
   text-decoration: underline;
   color: aliceblue;
   align-items: center;
   justify-content: center;
-  top:20%
-  
-
+  top: 28%;
 }
 
-.contactDetails{
+.contactDetails {
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  top: 10%;
-  width: 100%;
-
-}
-.contactIcons{
-position: relative;
-display: flex;
-align-items: center;
-justify-content: center;
-left: 5rem;
-width: 100%;
-}
-#igDiv{
+  top: 20%;
  
+}
+.contactIcons {
   position: relative;
-  border-radius: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  
+}
+.igDiv {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  right: 10rem;
+  width: 35%;
   
 }
-#igTheme{
+.gmailDiv{
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35%;
+}
+.gmailLink{
+  position: relative;
+  
+}
+.fbDiv{
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35%;
+}
+#igTheme {
   color: rgb(226, 74, 99);
-  
+  left: 5%;
 }
-#gmailTheme{
+#gmailTheme {
   color: rgba(161, 37, 37, 0.705);
-  
+  left: 31%;
 }
 
-#instaId{
-  position: relative;
-  right: 15%;
-  color: rgb(226, 74, 99);
 
-}
-#gmailId{
+#instaId {
   position: relative;
-  right: 33%;
+  
+  color: rgb(226, 74, 99);
+}
+#gmailId {
+  position: relative;
+  
   color: rgba(161, 37, 37, 0.705);
 }
-#fbId{
+#fbId {
   position: relative;
-  right: 10%;
+  
   color: rgb(90, 100, 231);
+}
+#link{
+  position: relative;
+  font-size: 1rem;
 }
 
 /* Footer */
-.footer{
- position: relative;
- display: flex;
- align-items: center;
- top: 12rem;
-  
-  
-}
-.footer > h4{
+.footer {
   position: relative;
-  top:10px;
-}
+  display: flex;
+  align-items: center;
+  top:36%;
+  justify-content: space-around;
 
-.builtInfo{
-  position: relative;
-  width:45%;
-  left:10px;
-  top: 10%;
 }
-.thankInfo{
+#builtInfo{
   position: relative;
-  
-  width:40%
-  
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
-.gitInfo{
+#builtInfo > p{
   position: relative;
-  left: 7%;
   font-size: 80%;
 }
-#gitIcon{
-  
-  color: black;
-}
-.builtInfo > h4{
+#builtUsing{
   position: relative;
-  top:3rem;
-
-}
-#reactSym{
-  position: relative;
-  left: 6rem;
-  
+  right: 10%;
 }
 #credits{
+  font-size: 80%;
+}
+
+#thankInfo{
   position: relative;
-  bottom: 2rem;
-  font-size: 10px;
+  right: 3%;
+  background-image: repeating-linear-gradient(
+    to left,
+    violet,
+    indigo,
+    blue,
+    green,
+    yellow,
+    orange,
+    red
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: flow 30s ease-in-out infinite;
+}
+#gitInfo{
+  position: relative;
+  font-size: 70%;
+}
+#gitIcon{
+  color: black;
 }

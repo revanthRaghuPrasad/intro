@@ -6,8 +6,8 @@ import { Spring } from "react-spring/renderprops";
 class Navbar extends Component {
   render() {
     return (
-      <div className='navComponent'>
-        <div>
+      <div className='firstDiv'>
+        <div className='navComponent'>
           <Spring
             from={{ opacity: 0, marginTop: -60 }}
             to={{ opacity: 1, marginTop: 0 }}
