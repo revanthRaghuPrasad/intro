@@ -8,7 +8,7 @@ class Contact extends Component {
     return (
       <div className='contactComponent' id='contactId'>
         <div id='homeButton'>
-          <Link smooth={true} to='homeId' duration={600}>
+          <Link smooth={true} to='homeId' duration={600} >
             <div className='aboutDownIcon'>
               <div className='arrow bounce'>
                 <Icon.Group size='big'>
@@ -67,11 +67,11 @@ class Contact extends Component {
         <div className='footer'>
           <div id='builtInfo'>
             <div id='builtUsing'>
-              <p>built using</p>
+              <p>Built using</p>
             </div>
 
-            <div id='reactSym'>
-              <Icon.Group size='big'>
+            <div id='reactIcon'>
+              <Icon.Group id="reactSym"size='big'>
                 <Icon name='react' />
               </Icon.Group>
 

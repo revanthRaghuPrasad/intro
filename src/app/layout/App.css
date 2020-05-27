@@ -23,7 +23,7 @@
 }
 .contactComponent {
   height: 100vh;
-  background-image: linear-gradient(#71b3b8, #f7a816);
+  background-image: linear-gradient(#71b3b8, #e07bd3);
   position: relative;
   width: 100%;
 }
@@ -60,7 +60,7 @@ body {
   align-content: center;
   justify-content: center;
   position: relative;
-  top: 8rem;
+  top: 7rem;
   font-family: "Merienda", cursive;
   color: aliceblue;
   text-decoration: underline;
@@ -361,17 +361,17 @@ body {
 #instaId {
   position: relative;
   
-  color: rgb(226, 74, 99);
+  color: aliceblue;
 }
 #gmailId {
   position: relative;
   
-  color: rgba(161, 37, 37, 0.705);
+  color:aliceblue;
 }
 #fbId {
   position: relative;
   
-  color: rgb(90, 100, 231);
+  color: aliceblue;
 }
 #link{
   position: relative;
@@ -393,16 +393,43 @@ body {
   align-items: center;
   justify-content: center;
 }
-#builtInfo > p{
-  position: relative;
-  font-size: 80%;
+#reactSym{
+  
+  color: aliceblue;
+  width: 85%;
+  -webkit-animation: icon-spin 2s infinite linear;
+          animation: icon-spin 2s infinite linear;
+}
+
+@-webkit-keyframes icon-spin {
+  0% {
+    -webkit-transform: rotate(0deg);
+            transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(359deg);
+            transform: rotate(359deg);
+  }
+}
+
+@keyframes icon-spin {
+  0% {
+    -webkit-transform: rotate(0deg);
+            transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(359deg);
+            transform: rotate(359deg);
+  }
 }
 #builtUsing{
   position: relative;
   right: 10%;
+  color: white;
 }
 #credits{
   font-size: 80%;
+  color: aliceblue;
 }
 
 #thankInfo{
