@@ -1,7 +1,7 @@
 import React from "react";
 import { useSpring, animated } from "react-spring";
 import { Spring } from "react-spring/renderprops";
-import { Icon } from "semantic-ui-react";
+import { Icon, Container } from "semantic-ui-react";
 import { Link } from "react-scroll";
 
 const calc = (x, y) => [
@@ -19,6 +19,7 @@ function Home() {
   }));
 
   return (
+    <Container className="container">
     <div id='homeId' className='homeComponent'>
       <div className='circle'>
         <animated.div
@@ -92,6 +93,7 @@ function Home() {
         </Spring>
       </div>
     </div>
+    </Container>
   );
 }
 export default Home;

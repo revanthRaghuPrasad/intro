@@ -1,3 +1,6 @@
+.App{
+  background-image: linear-gradient(#71b3b8, #e07bd3,#71b3b8, #e07bd3);
+}
 .navComponent {
   position: fixed;
   display: flex;
@@ -5,6 +8,7 @@
   align-items: center;
   top: 0.5rem;
 }
+
 .firstDiv{
   display: flex;
   justify-content: center;
@@ -103,7 +107,7 @@ body {
   display: flex;
   align-items: center;
   left: 5%;
-  top: 13rem;
+  top: 11rem;
 }
 .arrow {
   color: aliceblue;
