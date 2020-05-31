@@ -18,23 +18,35 @@
   align-items: center;
 }
 
-.homeComponent {
+@media only screen and (max-width: 360px) {
+  body{
+    widows: 100%;
+  }
+  .homeComponent{
+    font-size: small;
+  }
+  h1,h2,h3
+    {
+    font-size:medium;
+  }
   
+}
+
+.homeComponent {
   height: 100vh;
   background-image: linear-gradient(#71b3b8, #e07bd3);
-  width: 100%;
+  width: 100% ;
 }
 .aboutComponent {
-  
   height: 100vh;
   background-image: linear-gradient(#e07bd3, #71b3b8);
-  width: 100%;
+  width: 100% ;
 }
 .contactComponent {
   height: 100vh;
   background-image: linear-gradient(#71b3b8, #e07bd3);
   position: relative;
-  width: 100%;
+  width: 100% ;
 }
 
 .navigationBar label {
