@@ -1,4 +1,5 @@
 
+
 #navLabel{
   font-family: "Merienda", cursive;
 }
@@ -18,12 +19,16 @@
   align-items: center;
 }
 
-@media only screen and (max-width: 460px) {
-  body{
-    widows: 100%;
+@media only screen and (max-width: 767px) {
+  html,body{
+    overflow-x: hidden;
   }
+
+ 
   .homeComponent{
+    width: 150%;
     font-size: small;
+  
   }
   h1,h2,h3
     {
