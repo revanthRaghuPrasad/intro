@@ -1,10 +1,10 @@
 import React from "react";
-import { Icon, Image, Container } from "semantic-ui-react";
+import { Icon, Image } from "semantic-ui-react";
 import { Link } from "react-scroll";
 
 function About() {
   return (
-    <Container>
+    
       <div className='aboutComponent' id='aboutId'>
         <div className='aboutTiles'>
           <div id='aboutCard'>
@@ -51,7 +51,7 @@ function About() {
           </div>
         </Link>
       </div>
-    </Container>
+    
   );
 }
 

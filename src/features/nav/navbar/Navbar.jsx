@@ -25,7 +25,7 @@ class Navbar extends Component {
                         activeClass='active'
                         spy={true}
                       >
-                        <label>Home</label>
+                        <label id="navLabel">Home</label>
                       </Link>
                     </Menu.Item>
 
@@ -37,7 +37,7 @@ class Navbar extends Component {
                         activeClass='active'
                         spy={true}
                       >
-                        <label>About</label>
+                        <label id="navLabel">About</label>
                       </Link>
                     </Menu.Item>
 
@@ -49,7 +49,7 @@ class Navbar extends Component {
                         activeClass='active'
                         spy={true}
                       >
-                        <label>Contact</label>
+                        <label id="navLabel">Contact</label>
                       </Link>
                     </Menu.Item>
                   </Menu>

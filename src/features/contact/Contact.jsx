@@ -1,12 +1,12 @@
 import React, { Component } from "react";
-import { Icon, Container } from "semantic-ui-react";
+import { Icon } from "semantic-ui-react";
 import { Link } from "react-scroll";
 import SimpleMap from "../google-map/SimpleMap";
 
 class Contact extends Component {
   render() {
     return (
-      <Container>
+      
       <div className='contactComponent' id='contactId'>
         <div id='homeButton'>
           <Link smooth={true} to='homeId' duration={600} >
@@ -91,7 +91,6 @@ class Contact extends Component {
           </div>
         </div>
       </div>
-      </Container>
     );
   }
 }
