@@ -6,7 +6,7 @@ function About() {
   return (
     
       <div className='aboutComponent' id='aboutId'>
-        <div className='aboutTiles'>
+        
           <div id='aboutCard'>
             <h1 className='aboutId'>About me</h1>
             <h2>Hi there,</h2>
@@ -38,7 +38,7 @@ function About() {
                 <Image src='/assets/images/dbms.png' />
               </div>
             </div>
-          </div>
+          
         </div>
 
         <Link smooth={true} to='contactId' duration={600}>

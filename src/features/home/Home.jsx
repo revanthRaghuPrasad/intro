@@ -31,9 +31,9 @@ function Home() {
       </div>
       <div>
         <Spring
-          from={{ opacity: 0 ,marginRight: 100}}
+          from={{ opacity: 0 ,marginRight: 500}}
           to={{ opacity: 1 ,marginRight:0}}
-          config={{ delay: 1000, duration: 500 }}
+          config={{ delay: 1000, duration: 250 }}
         >
           {(props) => (
             <div style={props}>
@@ -46,9 +46,9 @@ function Home() {
       </div>
       <div>
         <Spring
-          from={{ opacity: 0, marginTop: 60 }}
-          to={{ opacity: 2, marginTop: 0 }}
-          config={{ delay: 1000, duration: 500 }}
+          from={{ opacity: 0, marginLeft: 500 }}
+          to={{ opacity: 2, marginLeft: 0 }}
+          config={{ delay: 1000, duration: 250 }}
         >
           {(props) => (
             <div style={props}>
@@ -73,13 +73,13 @@ function Home() {
 
       <div>
         <Spring
-          from={{ opacity: 0, marginLeft: 500 }}
+          from={{ opacity: 0, marginLeft: 400 }}
           to={{ opacity: 5,marginLeft:0 }}
           config={{ delay: 2500, duration: 1000 }}
         >
           {(props) => (
             <div style={props}>
-              <Link smooth={true} to='aboutId' duration={600}>
+              <Link smooth={true} to='aboutId' duration={300}>
                 <div className='downIcon'>
                   <div className='arrow bounce'>
                     <Icon.Group size='big'>

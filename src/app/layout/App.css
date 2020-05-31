@@ -45,14 +45,6 @@
 
 body {
   font-family: "Merienda", cursive;
-  background: transparent;
-  -webkit-touch-callout: none;
-  -webkit-user-select: none;
-  -khtml-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
-  user-select: none;
-  cursor: default;
 }
 
 .circle {
@@ -146,21 +138,6 @@ body {
 
 /* About component */
 
-.aboutTiles {
-  position: relative;
-  background-image: linear-gradient(#e07bd3, #71b3b8);
-  border-top: 0.1px solid rgb(243, 94, 193);
-  box-shadow: 0 2.8px 2.2px rgba(87, 85, 85, 0.925),
-    0 6.7px 5.3px rgb(150, 148, 148), 0 12.5px 10px rgb(132, 240, 240),
-    0 11px 17.9px rgb(216, 42, 207), 0 41.8px 33.4px rgb(104, 102, 102),
-    0 100px 80px#71b3b8;
-
-  top: 10%;
-  height: 80%;
-  width: 70%;
-  left: 15%;
-}
-
 #colorChange {
   color: aquamarine;
 }
@@ -171,7 +148,7 @@ body {
   position: relative;
   display: flex;
   left: 5%;
-  top: 3rem;
+  top: 12rem;
 }
 #aboutCard {
   position: relative;
@@ -226,7 +203,7 @@ body {
   position: relative;
 }
 .dbmsImg {
-  width: 25%;
+  width: 18%;
   position: relative;
   left: 25%;
 }
