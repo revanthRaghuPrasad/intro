@@ -1,6 +1,10 @@
-.App{
-  background-image: linear-gradient(#71b3b8, #e07bd3,#71b3b8, #e07bd3);
+
+
+
+body{
+  width: 100%;
 }
+
 .navComponent {
   position: fixed;
   display: flex;
@@ -16,7 +20,8 @@
 }
 
 .homeComponent {
-  height: 120vh;
+  
+  height: 100vh;
   background-image: linear-gradient(#71b3b8, #e07bd3);
   width: 100%;
 }
@@ -178,7 +183,7 @@ body {
 }
 .proficiency {
   position: relative;
-  top: 15%;
+  top: 8%;
 }
 #proId,
 .aboutId {
