@@ -272,7 +272,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  left: 40%;
+  bottom: 7rem;
+  left:43%;
 }
 
 #heading {
