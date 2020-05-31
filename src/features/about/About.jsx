@@ -41,7 +41,7 @@ function About() {
           
         </div>
 
-        <Link smooth={true} to='contactId' duration={600}>
+        <Link smooth={true} to='contactId' duration={300}>
           <div className='aboutDownIcon'>
             <div className='arrow bounce'>
               <Icon.Group size='big'>

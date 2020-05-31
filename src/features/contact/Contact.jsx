@@ -9,7 +9,7 @@ class Contact extends Component {
       
       <div className='contactComponent' id='contactId'>
         <div id='homeButton'>
-          <Link smooth={true} to='homeId' duration={600} >
+          <Link smooth={true} to='homeId' duration={300} >
             <div className='aboutDownIcon'>
               <div className='arrow bounce'>
                 <Icon.Group size='big'>
