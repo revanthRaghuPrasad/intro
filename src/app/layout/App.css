@@ -1,4 +1,4 @@
-
+/* comment */
 
 #navLabel{
   font-family: "Merienda", cursive;
@@ -24,7 +24,6 @@
     overflow-x: hidden;
   }
 
- 
   .homeComponent{
     width: 150%;
     font-size: small;
