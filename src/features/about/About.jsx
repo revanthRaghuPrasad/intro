@@ -24,9 +24,12 @@ function About() {
             <div>
               <h1 id='proId'>Proficiency</h1>
             </div>
-            <div className='imageGrid'>
+            
               <div className='htmlImg'>
                 <Image src='/assets/images/hcj.png' />
+              </div>
+              <div className='bootstrapImg'>
+                <Image src='/assets/images/bootstrap.png' />
               </div>
               <div className='javaImg'>
                 <Image src='/assets/images/java.png' />
@@ -34,11 +37,13 @@ function About() {
               <div className='springImg'>
                 <Image src='/assets/images/spring.png' />
               </div>
+              <div className='hibernateImg'>
+                <Image src='/assets/images/hibernate.png' />
+              </div>
               <div className='dbmsImg'>
                 <Image src='/assets/images/dbms.png' />
               </div>
-            </div>
-          
+           
         </div>
 
         <Link smooth={true} to='contactId' duration={300}>
