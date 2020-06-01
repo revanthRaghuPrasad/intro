@@ -24,7 +24,7 @@ function About() {
             <div>
               <h1 id='proId'>Proficiency</h1>
             </div>
-            
+            {/* about component latest update */}
               <div className='htmlImg'>
                 <Image src='/assets/images/hcj.png' />
               </div>
