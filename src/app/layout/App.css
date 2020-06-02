@@ -2,9 +2,42 @@
   html,body{
     overflow-x: hidden;
   }
-
+  .homeButton{
+    position: relative;
+    
+    
+  }
+  .greeting{
+    position: relative;
+    bottom: 3rem;
+  }
+  
+  .igDiv{
+    position: relative;
+    font-size: smaller;
+    bottom: 3rem;
+    
+    right: 3rem;
+    
+  }
+  .gmailDiv{
+    top:2rem;
+    left:2%;
+    font-size: smaller; 
+  }
+  #gmailId{
+    position: relative;
+    right:0.8rem;
+  }
+ 
+  .fbDiv{
+    font-size: smaller;
+    bottom: 3rem;
+    
+  }
+  
   .homeComponent{
-    width: 150%;
+    
     font-size: small;
   
   }
@@ -321,7 +354,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  bottom: 7rem;
+  top: 2rem;
   left:43%;
 }
 
@@ -373,6 +406,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  left:15%;
   width: 35%;
   
 }
@@ -392,21 +426,25 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  right:15%;
   width: 35%;
 }
 #igTheme {
   color: rgb(226, 74, 99);
-  left: 5%;
+  left: 6%;
+  
 }
 #gmailTheme {
   color: rgba(161, 37, 37, 0.705);
-  left: 31%;
+  left: 30%;
+  
 }
-
-
+#fbTheme{
+position: relative;
+left: 8%;
+}
 #instaId {
   position: relative;
-  
   color: aliceblue;
 }
 #gmailId {
@@ -421,6 +459,7 @@ body {
 }
 #link{
   position: relative;
+  
   font-size: 1rem;
 }
 
