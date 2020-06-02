@@ -2,6 +2,24 @@
   html,body{
     overflow-x: hidden;
   }
+  .proId{
+    position: relative;
+    top: -1rem;
+  }
+  .htmlImg{
+    position: relative;
+    top: 2rem;
+  }
+  .javaImg{
+    position: relative;
+    right:2rem;
+
+  }
+  .aboutDownDiv{
+    position: relative;
+    
+  }
+
   .homeButton{
     position: relative;
   }
@@ -204,7 +222,7 @@ body {
   width: 30px;
   position: relative;
   left: 5%;
-  top: 12rem;
+  
 }
 #aboutCard {
   position: relative;
@@ -221,6 +239,7 @@ body {
 .proficiency {
   position: relative;
   top: 8%;
+  height: 50%;
 }
 #proId,
 .aboutId {

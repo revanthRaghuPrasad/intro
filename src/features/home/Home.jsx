@@ -33,7 +33,7 @@ function Home() {
         <Spring
           from={{ opacity: 0 ,marginRight: 400}}
           to={{ opacity: 1 ,marginRight:0}}
-          config={{ delay: 1000, duration: 500 }}
+          config={{ delay: 1000, duration: 300 }}
         >
           {(props) => (
             <div style={props}>
@@ -48,7 +48,7 @@ function Home() {
         <Spring
           from={{ opacity: 0, marginLeft: 400 }}
           to={{ opacity: 2, marginLeft: 0 }}
-          config={{ delay: 1000, duration: 500 }}
+          config={{ delay: 1000, duration: 300 }}
         >
           {(props) => (
             <div style={props}>

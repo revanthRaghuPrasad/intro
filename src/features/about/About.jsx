@@ -14,12 +14,12 @@ function About() {
         <p id='aboutContent'>
           I'm from <span id='colorChange'>Bangalore,India. </span>I choose to be
           a <span id='colorChange'>Software developer</span> to bring my ideas
-          to life and help others see what I think a better world ... It gave me
+          to life and help others see what I think a better world is ... It gave me
           paper to write, and I knew what I was doing.
         </p>
       </div>
       <div className='proficiency'>
-        <div>
+        <div className="proId">
           <h1 id='proId'>Proficiency</h1>
         </div>
         {/* about component latest update */}
