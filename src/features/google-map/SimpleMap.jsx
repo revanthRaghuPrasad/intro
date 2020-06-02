@@ -10,7 +10,7 @@ class SimpleMap extends Component {
       lat: 12.883629,
       lng: 77.547105,
     },
-    zoom: 15,
+    zoom: 10
   };
 
   render() {

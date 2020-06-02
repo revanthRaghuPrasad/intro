@@ -4,8 +4,6 @@
   }
   .homeButton{
     position: relative;
-    
-    
   }
   .greeting{
     position: relative;
@@ -16,7 +14,6 @@
     position: relative;
     font-size: smaller;
     bottom: 3rem;
-    
     right: 3rem;
     
   }
