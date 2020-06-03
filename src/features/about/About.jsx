@@ -14,32 +14,33 @@ function About() {
         <p id='aboutContent'>
           I'm from <span id='colorChange'>Bangalore,India. </span>I choose to be
           a <span id='colorChange'>Software developer</span> to bring my ideas
-          to life and help others see what I think a better world is ... It gave me
-          paper to write, and I knew what I was doing.
+          to life and help others see what I think a better world is ... It gave
+          me paper to write, and I knew what I was doing.
         </p>
       </div>
       <div className='proficiency'>
-        <div className="proId">
+        <div className='proId'>
           <h1 id='proId'>Proficiency</h1>
         </div>
-        {/* about component latest update */}
-        <div className='htmlImg'>
-          <Image src='/assets/images/hcj.png' />
-        </div>
-        <div className='bootstrapImg'>
-          <Image src='/assets/images/bootstrap.png' />
-        </div>
-        <div className='javaImg'>
-          <Image src='/assets/images/java.png' />
-        </div>
-        <div className='springImg'>
-          <Image src='/assets/images/spring.png' />
-        </div>
-        <div className='hibernateImg'>
-          <Image src='/assets/images/hibernate.png' />
-        </div>
-        <div className='dbmsImg'>
-          <Image src='/assets/images/dbms.png' />
+        <div className='profImages'>
+          <div className='htmlImg'>
+            <Image src='/assets/images/hcj.png' />
+          </div>
+          <div className='bootstrapImg'>
+            <Image src='/assets/images/bootstrap.png' />
+          </div>
+          <div className='javaImg'>
+            <Image src='/assets/images/java.png' />
+          </div>
+          <div className='springImg'>
+            <Image src='/assets/images/spring.png' />
+          </div>
+          <div className='hibernateImg'>
+            <Image src='/assets/images/hibernate.png' />
+          </div>
+          <div className='dbmsImg'>
+            <Image src='/assets/images/dbms.png' />
+          </div>
         </div>
       </div>
 
